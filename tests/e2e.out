@@ -516,7 +516,7 @@
   {
    "name": "mobile e2e: held-out book classified correctly",
    "pass": true,
-   "detail": "{\"probs\":[0.9999998807907104,1.5381897355837282e-7],\"names\":[\"كتاب\",\"كرسي\"]}"
+   "detail": "{\"probs\":[0.9999774694442749,0.000022504018488689326],\"names\":[\"كتاب\",\"كرسي\"]}"
   },
   {
    "name": "mobile e2e no overflow",
@@ -534,6 +534,755 @@
    "detail": "{\"shown\":true,\"left\":82,\"right\":382,\"vw\":390}"
   },
   {
+   "name": "consent desktop/guided/ar page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent desktop/guided/ar bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/guided/ar consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/guided/ar keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/ar dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/ar approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"إيقاف الكاميرا\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent desktop/guided/ar turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/ar capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/ar late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/ar denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/ar missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/ar busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/ar unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/en page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent desktop/guided/en bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/guided/en consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/guided/en keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/en dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/en approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"Turn camera off\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent desktop/guided/en turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/en capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/guided/en late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/guided/en denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Camera permission was denied. You can upload photos from your device instead.\",\"expected\":\"Camera permission was denied. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/en missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/en busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Could not start the camera. You can upload images from your device instead.\",\"expected\":\"Could not start the camera. You can upload images from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent desktop/guided/en unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/ar page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent desktop/clean/ar bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/clean/ar consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/clean/ar keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/ar dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/ar approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"إيقاف الكاميرا\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent desktop/clean/ar turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/ar capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/ar late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/ar denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/ar missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/ar busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/ar unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/en page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent desktop/clean/en bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/clean/en consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent desktop/clean/en keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/en dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/en approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"Turn camera off\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent desktop/clean/en turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/en capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent desktop/clean/en late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent desktop/clean/en denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Camera permission was denied. You can upload photos from your device instead.\",\"expected\":\"Camera permission was denied. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/en missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/en busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Could not start the camera. You can upload images from your device instead.\",\"expected\":\"Could not start the camera. You can upload images from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent desktop/clean/en unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/ar page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent mobile/guided/ar bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/guided/ar consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/guided/ar keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/ar dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/ar approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"إيقاف الكاميرا\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent mobile/guided/ar turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/ar capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/ar late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/ar denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/ar missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/ar busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/ar unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/en page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent mobile/guided/en bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/guided/en consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/guided/en keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/en dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/en approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"Turn camera off\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent mobile/guided/en turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/en capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/guided/en late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/guided/en denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Camera permission was denied. You can upload photos from your device instead.\",\"expected\":\"Camera permission was denied. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/en missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/en busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Could not start the camera. You can upload images from your device instead.\",\"expected\":\"Could not start the camera. You can upload images from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent mobile/guided/en unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/ar page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent mobile/clean/ar bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/clean/ar consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"هل تريد تشغيل الكاميرا؟\",\"on\":\"تشغيل الكاميرا\",\"off\":\"إبقاؤها مغلقة (رفع صور)\",\"privacy\":\"كل شيء يعمل على هذا الجهاز، ولا تُرفع أي صور إلى الإنترنت.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"rtl\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/clean/ar keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/ar dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/ar approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"إيقاف الكاميرا\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent mobile/clean/ar turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/ar capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/ar late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/ar denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لم يُسمح باستخدام الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/ar missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/ar busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"تعذّر تشغيل الكاميرا. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/ar unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"expected\":\"لا توجد كاميرا متاحة على هذا الجهاز. يمكنك رفع الصور من جهازك بدلًا من ذلك.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/en page load does not request camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[0,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en asks before requesting camera",
+   "pass": true,
+   "detail": "{\"s\":{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":true,\"n\":[0,0,0,0,0]},\"prompt\":{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}}"
+  },
+  {
+   "name": "consent mobile/clean/en bilingual consent text and privacy line",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/clean/en consent dialog fits and follows direction",
+   "pass": true,
+   "detail": "{\"title\":\"Turn the camera on?\",\"on\":\"Camera on\",\"off\":\"Keep off (upload photos)\",\"privacy\":\"Everything runs on this device, and no photos are uploaded.\",\"privacyVisible\":true,\"buttonCount\":2,\"dir\":\"ltr\",\"align\":\"start\",\"titleAlign\":\"start\",\"fits\":true,\"buttonsFit\":true,\"videoVisible\":false}"
+  },
+  {
+   "name": "consent mobile/clean/en keep off uploads without camera",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en upload fallback notice visible",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/en dismissing consent keeps camera off",
+   "pass": true,
+   "detail": "{\"calls\":0,\"tracks\":[],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en language switch preserves open consent",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/en approval starts camera once",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"live\",\"live\"],\"allEnded\":false,\"video\":true,\"open\":true,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en turn-off button visible while active",
+   "pass": true,
+   "detail": "{\"text\":\"Turn camera off\",\"visible\":true,\"hit\":true}"
+  },
+  {
+   "name": "consent mobile/clean/en turn off stops all tracks",
+   "pass": true,
+   "detail": "{\"calls\":1,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,0,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en reopening asks again",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/en capture adds photo and stops tracks",
+   "pass": true,
+   "detail": "{\"calls\":2,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en can turn off while waiting for permission",
+   "pass": true
+  },
+  {
+   "name": "consent mobile/clean/en late camera stream is stopped after cancellation",
+   "pass": true,
+   "detail": "{\"calls\":3,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,0,0,0]}"
+  },
+  {
+   "name": "consent mobile/clean/en denied falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Camera permission was denied. You can upload photos from your device instead.\",\"expected\":\"Camera permission was denied. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":4,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,1,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/en missing falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":5,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,2,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/en busy falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"Could not start the camera. You can upload images from your device instead.\",\"expected\":\"Could not start the camera. You can upload images from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,3,0,0]}}"
+  },
+  {
+   "name": "consent mobile/clean/en unsupported falls back to upload",
+   "pass": true,
+   "detail": "{\"fb\":{\"message\":\"No camera is available on this device. You can upload photos from your device instead.\",\"expected\":\"No camera is available on this device. You can upload photos from your device instead.\",\"upload\":true,\"fits\":true},\"s\":{\"calls\":6,\"tracks\":[\"ended\",\"ended\"],\"allEnded\":true,\"video\":false,\"open\":false,\"n\":[1,1,4,0,0]}}"
+  },
+  {
+   "name": "consent trained test camera asks before starting",
+   "pass": true
+  },
+  {
+   "name": "consent trained test camera leaving page stops tracks",
+   "pass": true
+  },
+  {
+   "name": "consent trained test camera camera capture classifies test image",
+   "pass": true
+  },
+  {
+   "name": "consent trained test camera declined test camera accepts uploaded image",
+   "pass": true
+  },
+  {
+   "name": "privacy: only same-origin GET requests for app and model files; no image uploads",
+   "pass": true,
+   "detail": "{\"requests\":98,\"methods\":[\"GET\"],\"paths\":[\"/clean.html\",\"/css/styles.css\",\"/guided.html\",\"/index.html\",\"/js/app.js\",\"/js/i18n.js\",\"/vendor/mobilenet/group1-shard1of4\",\"/vendor/mobilenet/group1-shard2of4\",\"/vendor/mobilenet/group1-shard3of4\",\"/vendor/mobilenet/group1-shard4of4\",\"/vendor/mobilenet/model.json\",\"/vendor/tf.min.js\"],\"webSockets\":0,\"suspicious\":[]}"
+  },
+  {
    "name": "no browser errors or failed requests",
    "pass": true,
    "detail": "[]"
@@ -542,70 +1291,70 @@
  "e2e": {
   "guardFew": "كل فئة تحتاج إلى 3 صور على الأقل. ينقص: كتاب (2/3)، كرسي (2/3).",
   "guardOk": "جاهز للتدريب — عدد الفئات: 2، عدد الصور: 11.",
-  "trainSeconds": 7.284,
+  "trainSeconds": 6.634,
   "history": [
    {
-    "loss": 0.5962104797363281,
-    "acc": 0.625
+    "loss": 0.5390398502349854,
+    "acc": 0.75
    },
    {
-    "loss": 0.10762634873390198,
+    "loss": 0.031068548560142517,
     "acc": 1
    },
    {
-    "loss": 0.021024934947490692,
+    "loss": 0.0036688465625047684,
     "acc": 1
    },
    {
-    "loss": 0.005608402658253908,
+    "loss": 0.0009573128190822899,
     "acc": 1
    },
    {
-    "loss": 0.0020443126559257507,
+    "loss": 0.00038450901047326624,
     "acc": 1
    },
    {
-    "loss": 0.000988417654298246,
+    "loss": 0.0001948199060279876,
     "acc": 1
    },
    {
-    "loss": 0.0005089362384751439,
+    "loss": 0.00012014340609312057,
     "acc": 1
    },
    {
-    "loss": 0.0003151905257254839,
+    "loss": 0.00010709568596212193,
     "acc": 1
    },
    {
-    "loss": 0.00021011929493397474,
+    "loss": 0.00010173767077503726,
     "acc": 1
    },
    {
-    "loss": 0.00016421597683802247,
+    "loss": 0.00010043109068647027,
     "acc": 1
    },
    {
-    "loss": 0.00013134746404830366,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
-    "loss": 0.00011763353541027755,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
-    "loss": 0.00010777996067190543,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
-    "loss": 0.00010430951078888029,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
-    "loss": 0.00010159823432331905,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
-    "loss": 0.00010022967762779444,
+    "loss": 0.00009998179302783683,
     "acc": 1
    },
    {
@@ -633,60 +1382,60 @@
     "file": "book_test_100.png",
     "predicted": "كتاب",
     "expected": "كتاب",
-    "confidence": 0.9999562501907349,
+    "confidence": 0.9999920129776001,
     "probs": {
-     "كتاب": 0.9999562501907349,
-     "كرسي": 0.000043773179640993476
+     "كتاب": 0.9999920129776001,
+     "كرسي": 0.000008008722943486646
     }
    },
    {
     "file": "chair_test_100.png",
     "predicted": "كرسي",
     "expected": "كرسي",
-    "confidence": 0.9999793767929077,
+    "confidence": 0.999994158744812,
     "probs": {
-     "كتاب": 0.000020631241568480618,
-     "كرسي": 0.9999793767929077
+     "كتاب": 0.000005857600626768544,
+     "كرسي": 0.999994158744812
     }
    },
    {
     "file": "book_test_101.png",
     "predicted": "كتاب",
     "expected": "كتاب",
-    "confidence": 0.9998461008071899,
+    "confidence": 0.999998927116394,
     "probs": {
-     "كتاب": 0.9998461008071899,
-     "كرسي": 0.0001539336226414889
+     "كتاب": 0.999998927116394,
+     "كرسي": 0.000001121165837503213
     }
    },
    {
     "file": "chair_test_101.png",
     "predicted": "كرسي",
     "expected": "كرسي",
-    "confidence": 0.9999936819076538,
+    "confidence": 0.9999990463256836,
     "probs": {
-     "كتاب": 0.000006335400030366145,
-     "كرسي": 0.9999936819076538
+     "كتاب": 9.291742344430531e-7,
+     "كرسي": 0.9999990463256836
     }
    },
    {
     "file": "book_test_102.png",
     "predicted": "كتاب",
     "expected": "كتاب",
-    "confidence": 0.9999529123306274,
+    "confidence": 0.9999942779541016,
     "probs": {
-     "كتاب": 0.9999529123306274,
-     "كرسي": 0.00004712757800007239
+     "كتاب": 0.9999942779541016,
+     "كرسي": 0.000005684547886630753
     }
    },
    {
     "file": "chair_test_102.png",
     "predicted": "كرسي",
     "expected": "كرسي",
-    "confidence": 0.9999855756759644,
+    "confidence": 0.9999939203262329,
     "probs": {
-     "كتاب": 0.000014473689589067362,
-     "كرسي": 0.9999855756759644
+     "كتاب": 0.000006046095677447738,
+     "كرسي": 0.9999939203262329
     }
    }
   ],
@@ -700,7 +1449,7 @@
   },
   "mobilePrediction": {
    "predicted": "كتاب",
-   "confidence": 0.9999998807907104,
+   "confidence": 0.9999774694442749,
    "classes": [
     {
      "id": 1,
@@ -713,6 +1462,28 @@
      "n": 4
     }
    ]
+  },
+  "consentNetwork": {
+   "requests": 98,
+   "methods": [
+    "GET"
+   ],
+   "paths": [
+    "/clean.html",
+    "/css/styles.css",
+    "/guided.html",
+    "/index.html",
+    "/js/app.js",
+    "/js/i18n.js",
+    "/vendor/mobilenet/group1-shard1of4",
+    "/vendor/mobilenet/group1-shard2of4",
+    "/vendor/mobilenet/group1-shard3of4",
+    "/vendor/mobilenet/group1-shard4of4",
+    "/vendor/mobilenet/model.json",
+    "/vendor/tf.min.js"
+   ],
+   "webSockets": 0,
+   "suspicious": []
   }
  },
  "desktop/guided/ar": {

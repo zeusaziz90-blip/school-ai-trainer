@@ -212,27 +212,153 @@
     } catch (e) { state.badFile = true; render(); }
   }
 
-  // ---------- webcam ----------
+  // ---------- webcam: consent is required every time ----------
   let camStream = null;
   let camTarget = null; // class object or "test"
-  async function openCamera(target) {
+  let camPhase = "closed"; // closed, consent, starting, active, fallback
+  let camSession = 0;
+  let camErrorKey = null;
+  let camReturnFocus = null;
+  let uploadNoticeVisible = false;
+
+  function stopStream(stream) {
+    if (stream) stream.getTracks().forEach((tr) => tr.stop());
+  }
+
+  function renderCamera() {
+    const open = camPhase !== "closed";
+    $("camModal").hidden = !open;
+    const running = camPhase === "starting" || camPhase === "active";
+    $("camTitle").textContent = t(camPhase === "consent" ? "camConsentTitle" : "camTitle");
+    $("camPrivacy").textContent = t("camPrivacy");
+    $("camHint").textContent = t("camHint");
+    $("camHint").hidden = camPhase === "fallback";
+    $("camAllow").textContent = t("camAllow");
+    $("camDecline").textContent = t("camDecline");
+    $("camOff").textContent = t("camOff");
+    $("camStatus").textContent = running ? t(camPhase === "active" ? "camOn" : "camStarting") : "";
+    $("camCapture").textContent = t("camCapture");
+    $("camClose").textContent = t("camOff");
+    $("camUpload").textContent = t("camUpload");
+    $("camFallbackClose").textContent = t("camClose");
+    $("camConsent").hidden = camPhase !== "consent";
+    $("camActiveBar").hidden = !running;
+    $("camActiveActions").hidden = !running;
+    $("camVideo").hidden = !running;
+    $("camCapture").disabled = camPhase !== "active";
+    $("camFallbackActions").hidden = camPhase !== "fallback";
+    $("camError").textContent = camErrorKey ? t(camErrorKey) : "";
+    $("uploadNotice").textContent = uploadNoticeVisible ? t("camUseUpload") : "";
+    $("uploadNotice").hidden = !uploadNoticeVisible;
+  }
+
+  function openCamera(target) {
+    if (camPhase !== "closed") return;
     camTarget = target;
-    $("camModal").hidden = false;
-    $("camError").textContent = "";
+    camReturnFocus = document.activeElement;
+    camSession++;
+    camPhase = "consent";
+    camErrorKey = null;
+    uploadNoticeVisible = false;
+    renderCamera();
+    $("camTitle").focus();
+  }
+
+  function releaseCamera() {
+    camSession++;
+    stopStream(camStream);
+    camStream = null;
+    const v = $("camVideo");
+    stopStream(v.srcObject);
+    v.pause();
+    v.srcObject = null;
+  }
+
+  async function startCamera() {
+    if (camPhase !== "consent") return; // only the consent button can start here
+    const session = ++camSession;
+    camPhase = "starting";
+    camErrorKey = null;
+    renderCamera();
+    $("camOff").focus();
     try {
-      camStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
-      $("camVideo").srcObject = camStream;
+      if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== "function") {
+        const err = new Error("camera unavailable");
+        err.name = "NotFoundError";
+        throw err;
+      }
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
+      // The user may have cancelled while the browser permission prompt was open.
+      if (session !== camSession || camPhase !== "starting") {
+        stopStream(stream);
+        return;
+      }
+      camStream = stream;
+      camPhase = "active";
+      stream.getTracks().forEach((tr) => {
+        tr.addEventListener("ended", () => {
+          if (camStream === stream) showCameraFallback("camMissing");
+        });
+      });
+      renderCamera();
+      $("camVideo").srcObject = stream;
       await $("camVideo").play().catch(() => {});
+      if (session === camSession && camPhase === "active") $("camCapture").focus();
     } catch (e) {
-      $("camError").textContent = t("camError");
+      if (session !== camSession) return;
+      const name = e && e.name;
+      const key = (name === "NotAllowedError" || name === "PermissionDeniedError" || name === "SecurityError")
+        ? "camDenied"
+        : (name === "NotFoundError" || name === "DevicesNotFoundError" || name === "OverconstrainedError")
+          ? "camMissing" : "camError";
+      showCameraFallback(key);
     }
-    $("camCapture").focus();
   }
+
+  function showCameraFallback(key) {
+    releaseCamera();
+    camPhase = "fallback";
+    camErrorKey = key;
+    renderCamera();
+    $("camUpload").focus();
+  }
+
   function closeCamera() {
-    if (camStream) { camStream.getTracks().forEach((tr) => tr.stop()); camStream = null; }
-    $("camVideo").srcObject = null;
-    $("camModal").hidden = true;
+    const wasOpen = camPhase !== "closed";
+    releaseCamera();
+    camPhase = "closed";
+    camErrorKey = null;
+    renderCamera();
+    if (wasOpen) {
+      let target = camReturnFocus;
+      if (target && !target.isConnected && camTarget && camTarget !== "test") {
+        const card = Array.from(document.querySelectorAll(".class-card")).find((el) => String(el.dataset.classId) === String(camTarget.id));
+        target = card ? card.querySelector('[data-act="cam"]') : null;
+      }
+      if (target && target.isConnected) target.focus({ preventScroll: true });
+    }
   }
+
+  function chooseCameraUpload() {
+    if (camPhase !== "consent" && camPhase !== "fallback") return;
+    const target = camTarget;
+    closeCamera();
+    uploadNoticeVisible = true;
+    renderCamera();
+    const input = $("camFallbackFile");
+    input.value = "";
+    input.multiple = target !== "test";
+    input.onchange = () => {
+      const files = Array.from(input.files || []);
+      input.value = "";
+      if (!files.length) return;
+      if (target === "test") classifyFile(files[0]);
+      else if (target) addFiles(target, files);
+    };
+    // Called directly from the button click so mobile browsers allow the picker.
+    input.click();
+  }
+
   function capture() {
     const v = $("camVideo");
     if (!camStream || !v.videoWidth) return;
@@ -552,11 +678,7 @@
     $("compList").innerHTML = [["comp1", "comp1Desc"], ["comp2", "comp2Desc"]].map(([c, d]) => "<li>" + escapeHtml(t(c)) + (guided() ? '<div class="small">' + escapeHtml(t(d)) + "</div>" : "") + "</li>").join("");
     $("compSource").textContent = t("compSource");
     $("privacyNote").textContent = t("privacyNote");
-    $("camTitle").textContent = t("camTitle");
-    $("camHint").textContent = t("camHint");
-    $("camCapture").textContent = t("camCapture");
-    $("camClose").textContent = t("camClose");
-    if (!$("camModal").hidden && $("camError").textContent) $("camError").textContent = t("camError");
+    renderCamera();
     hideTip();
   }
 
@@ -598,6 +720,23 @@
   $("testCamBtn").addEventListener("click", () => openCamera("test"));
   $("camCapture").addEventListener("click", capture);
   $("camClose").addEventListener("click", closeCamera);
+  $("camOff").addEventListener("click", closeCamera);
+  $("camFallbackClose").addEventListener("click", closeCamera);
+  $("camAllow").addEventListener("click", startCamera);
+  $("camDecline").addEventListener("click", chooseCameraUpload);
+  $("camUpload").addEventListener("click", chooseCameraUpload);
+  window.addEventListener("pagehide", closeCamera);
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Tab" || camPhase === "closed") return;
+    const items = Array.from($("camModal").querySelectorAll("button")).filter((el) => !el.disabled && el.getClientRects().length);
+    if (!items.length) return;
+    const first = items[0], last = items[items.length - 1];
+    if (ev.shiftKey && (document.activeElement === first || !$("camModal").contains(document.activeElement) || document.activeElement === $("camTitle"))) {
+      ev.preventDefault(); last.focus();
+    } else if (!ev.shiftKey && (document.activeElement === last || !$("camModal").contains(document.activeElement))) {
+      ev.preventDefault(); first.focus();
+    }
+  });
   const td = $("testDrop");
   ["dragenter", "dragover"].forEach((evn) => td.addEventListener(evn, (ev) => { ev.preventDefault(); td.classList.add("dragover"); }));
   ["dragleave", "drop"].forEach((evn) => td.addEventListener(evn, (ev) => { ev.preventDefault(); td.classList.remove("dragover"); }));

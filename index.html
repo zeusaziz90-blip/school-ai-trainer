@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>علّم الحاسب يتعرّف على مدرستك</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=consent1">
 </head>
 <body>
 <header class="topbar">
@@ -43,6 +43,7 @@
       <button type="button" class="btn secondary" id="addClassBtn"></button>
     </div>
     <p class="hint-text" id="classesHint"></p>
+    <p id="uploadNotice" class="upload-notice" role="status"></p>
     <div id="classGrid" class="class-grid"></div>
     <div id="dataNudges" class="nudges" aria-live="polite"></div>
   </section>
@@ -100,23 +101,37 @@
   <p id="privacyNote"></p>
 </footer>
 
-<div class="modal" id="camModal" hidden role="dialog" aria-modal="true" aria-labelledby="camTitle">
+<div class="modal" id="camModal" hidden role="dialog" aria-modal="true" aria-labelledby="camTitle" aria-describedby="camPrivacy">
   <div class="modal-box">
-    <h3 id="camTitle"></h3>
+    <div id="camActiveBar" class="cam-active-bar" hidden>
+      <span id="camStatus" role="status" aria-live="polite"></span>
+      <button type="button" class="btn cam-off" id="camOff"></button>
+    </div>
+    <h3 id="camTitle" tabindex="-1"></h3>
+    <p id="camPrivacy" class="cam-privacy"></p>
     <p class="cam-hint" id="camHint"></p>
-    <video id="camVideo" autoplay playsinline muted></video>
+    <video id="camVideo" autoplay playsinline muted hidden></video>
     <p id="camError" class="guardrail" role="alert"></p>
-    <div class="modal-actions">
+    <div class="cam-choices" id="camConsent">
+      <button type="button" class="btn primary" id="camAllow"></button>
+      <button type="button" class="btn secondary" id="camDecline"></button>
+    </div>
+    <div class="modal-actions" id="camActiveActions" hidden>
       <button type="button" class="btn primary" id="camCapture"></button>
       <button type="button" class="btn secondary" id="camClose"></button>
     </div>
+    <div class="cam-choices" id="camFallbackActions" hidden>
+      <button type="button" class="btn primary" id="camUpload"></button>
+      <button type="button" class="btn secondary" id="camFallbackClose"></button>
+    </div>
   </div>
 </div>
+<input type="file" id="camFallbackFile" accept="image/*" hidden>
 
 <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
 <script src="vendor/tf.min.js"></script>
-<script src="js/i18n.js"></script>
-<script src="js/app.js"></script>
+<script src="js/i18n.js?v=consent1"></script>
+<script src="js/app.js?v=consent1"></script>
 </body>
 </html>

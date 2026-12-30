@@ -108,6 +108,7 @@ async function uploadToClass(page, idx, files) {
     check(tag + ' encourages camera for classroom objects', scope.firstAction && scope.camera === (lang === 'ar' ? 'التقاط بالكاميرا' : 'Take a photo') && (mode === 'clean' || (lang === 'ar' ? scope.text.includes('كاميرا جهازك') : scope.text.includes('Use your device camera'))));
     check(tag + ' keeps SDAIA mapping', scope.comps.includes('D2.3') && scope.comps.includes('D1.2'));
     await page.locator('.class-card').nth(0).locator('[data-act=cam]').click();
+    await page.click('#camAllow');
     await page.waitForFunction(() => document.getElementById('camVideo').videoWidth > 0, null, {timeout: 10000});
     const camModal = await page.evaluate(() => ({
       open: !document.getElementById('camModal').hidden,
@@ -248,6 +249,7 @@ async function uploadToClass(page, idx, files) {
     await page.goto(BASE + 'index.html?mode=guided&lang=ar');
     await page.waitForFunction(() => window.__schoolTrainer.state.mobilenet, null, { timeout: 60000 });
     await page.locator('.class-card').nth(0).locator('[data-act=cam]').click();
+    await page.click('#camAllow');
     await page.waitForTimeout(1500);
     const camOk = await page.evaluate(() => { const v = document.getElementById('camVideo'); return { open: !document.getElementById('camModal').hidden, w: v.videoWidth, err: document.getElementById('camError').textContent }; });
     results.e2e.webcam = camOk;
@@ -283,6 +285,8 @@ async function uploadToClass(page, idx, files) {
     check('mobile tooltip tap shows and stays on screen', tv.shown && tv.left >= 0 && tv.right <= tv.vw, JSON.stringify(tv));
     await ctx.close();
   }
+
+  await require('./consent.cjs')({ browser, BASE, IMG, SHOTS, check, attach, results });
 
   await browser.close();
   check('no browser errors or failed requests', results.errors.length === 0, JSON.stringify(results.errors));

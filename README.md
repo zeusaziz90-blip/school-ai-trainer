@@ -41,6 +41,12 @@ The header has two clearly labelled switches: **Explanation mode** (With hints /
 
 **Guardrails (both modes):** training stays disabled until there are at least 2 classes and every class has at least 3 images, and a message names the classes that are short. If classes or images change after training, testing is blocked until the model is retrained. Files that are not readable images are skipped with a message.
 
+## Camera consent and privacy
+
+Both modes ask **«هل تريد تشغيل الكاميرا؟» / "Turn the camera on?"** every time a student chooses the camera, for both training and testing. The app calls the camera API only after **Camera on / تشغيل الكاميرا**. **Keep off (upload photos) / إبقاؤها مغلقة (رفع صور)** opens the file picker for the same class or test. While the camera is starting or running, **Turn camera off / إيقاف الكاميرا** stays visible and stops all camera tracks. Capturing a photo also turns the camera off. If there is no camera or permission is denied, students can upload photos instead.
+
+Everything runs on this device, and no photos are uploaded. The browser only downloads the app and its model files.
+
 ## SDAIA competency mapping
 
 Verified against the official SDAIA document *Data & AI Competency Framework for K-12 Education* (إطار كفايات البيانات والذكاء الاصطناعي للتعليم العام), First Version, September 2026. It defines twenty-two competencies across five domains for ages 3–18.
@@ -76,7 +82,7 @@ cd tests && node e2e.cjs
 
 The synthetic Book and Chair images can be regenerated with `python3 tests/make_images.py` (requires Pillow).
 
-The suite needs Playwright (`playwright-core`) and Chrome. It covers both modes, both languages, desktop 1280×900 and mobile 390×844, and runs a real training and prediction pass.
+The suite needs Playwright (`playwright-core`) and Chrome. It covers both modes, both languages, desktop 1280×900 and mobile 390×844, and runs real training and prediction passes. It also runs `tests/consent.cjs`, which checks camera consent, camera shutdown, upload fallbacks, and network requests.
 
 ## Limitations
 

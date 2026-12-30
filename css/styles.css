@@ -154,3 +154,19 @@ footer { max-width: 1100px; margin: 0 auto; padding: 8px 16px 24px; color: var(-
   main { padding: 10px; }
   .test-result { grid-template-columns: 1fr; }
 }
+
+.modal { overflow-y: auto; }
+.modal-box { max-height: calc(100dvh - 24px); overflow-y: auto; text-align: start; overflow-wrap: anywhere; }
+.modal-box h3 { margin-top: 0; font-size: 1.35rem; }
+.cam-privacy { background: var(--green-soft); color: var(--green-dark); border-radius: 10px; padding: 10px 12px; margin: 10px 0; font-weight: 700; }
+.cam-choices { display: grid; gap: 10px; margin-top: 16px; }
+.cam-choices .btn { width: 100%; min-height: 48px; text-align: center; }
+.cam-active-bar { position: sticky; top: -16px; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; background: #fff; padding: 4px 0 10px; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
+.cam-active-bar span { font-weight: 700; }
+.btn.cam-off { background: var(--err); color: #fff; min-height: 44px; }
+.modal-actions { flex-wrap: wrap; }
+#camError:empty { margin: 0; }
+.upload-notice { background: var(--green-soft); color: var(--green-dark); padding: 8px 12px; border-radius: 10px; margin: 4px 0 12px; }
+@media (max-height: 500px) {
+  #camVideo { max-height: 40dvh; }
+}
