@@ -1,0 +1,854 @@
+{
+ "errors": [],
+ "checks": [
+  {
+   "name": "desktop/guided/ar dir/lang",
+   "pass": true,
+   "detail": "rtl/ar"
+  },
+  {
+   "name": "desktop/guided/ar guided has steps+tooltips",
+   "pass": true,
+   "detail": "{\"dir\":\"rtl\",\"lang\":\"ar\",\"stepsVisible\":true,\"stepCount\":4,\"tips\":18,\"nudges\":1,\"hints\":3,\"modePressed\":[\"true\",\"false\"],\"trainDisabled\":true,\"guard\":\"تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.\",\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "desktop/guided/ar train disabled initially",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "desktop/guided/ar guardrail message shown",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "desktop/guided/ar no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":1280,\"cw\":1280,\"bw\":1280}"
+  },
+  {
+   "name": "desktop/guided/ar no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "desktop/guided/ar school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"classes\":[\"كتاب\",\"قلم\",\"حقيبة مدرسية\",\"كرسي\",\"سبورة\"]}"
+  },
+  {
+   "name": "desktop/guided/ar school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/ar encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/ar keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/ar camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"وجّه الكاميرا إلى شيء واحد داخل فصلك واجعله واضحًا في وسط الصورة. تجنّب تصوير الأشخاص والأسماء.\",\"sw\":1280,\"cw\":1280}"
+  },
+  {
+   "name": "desktop/guided/en dir/lang",
+   "pass": true,
+   "detail": "ltr/en"
+  },
+  {
+   "name": "desktop/guided/en guided has steps+tooltips",
+   "pass": true,
+   "detail": "{\"dir\":\"ltr\",\"lang\":\"en\",\"stepsVisible\":true,\"stepCount\":4,\"tips\":18,\"nudges\":1,\"hints\":3,\"modePressed\":[\"true\",\"false\"],\"trainDisabled\":true,\"guard\":\"You need at least two classes that contain images. Add a class or images to continue.\",\"title\":\"Teach a computer to recognize your school\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "desktop/guided/en train disabled initially",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "desktop/guided/en guardrail message shown",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "desktop/guided/en no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":1280,\"cw\":1280,\"bw\":1280}"
+  },
+  {
+   "name": "desktop/guided/en no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "desktop/guided/en school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"Teach a computer to recognize your school\",\"classes\":[\"Book\",\"Pen\",\"School bag\",\"Chair\",\"Whiteboard\"]}"
+  },
+  {
+   "name": "desktop/guided/en school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/en encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/en keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "desktop/guided/en camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"Point the camera at one classroom object and keep it clear in the center of the frame. Avoid photographing people or names.\",\"sw\":1280,\"cw\":1280}"
+  },
+  {
+   "name": "desktop/clean/ar dir/lang",
+   "pass": true,
+   "detail": "rtl/ar"
+  },
+  {
+   "name": "desktop/clean/ar clean has no steps/tooltips/nudges/hints",
+   "pass": true,
+   "detail": "{\"dir\":\"rtl\",\"lang\":\"ar\",\"stepsVisible\":false,\"stepCount\":0,\"tips\":0,\"nudges\":0,\"hints\":0,\"modePressed\":[\"false\",\"true\"],\"trainDisabled\":true,\"guard\":\"تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.\",\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "desktop/clean/ar train disabled initially",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "desktop/clean/ar guardrail message shown",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "desktop/clean/ar no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":1280,\"cw\":1280,\"bw\":1280}"
+  },
+  {
+   "name": "desktop/clean/ar no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "desktop/clean/ar school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"classes\":[\"كتاب\",\"قلم\",\"حقيبة مدرسية\",\"كرسي\",\"سبورة\"]}"
+  },
+  {
+   "name": "desktop/clean/ar school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/ar encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/ar keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/ar camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"وجّه الكاميرا إلى شيء واحد داخل فصلك واجعله واضحًا في وسط الصورة. تجنّب تصوير الأشخاص والأسماء.\",\"sw\":1280,\"cw\":1280}"
+  },
+  {
+   "name": "desktop/clean/en dir/lang",
+   "pass": true,
+   "detail": "ltr/en"
+  },
+  {
+   "name": "desktop/clean/en clean has no steps/tooltips/nudges/hints",
+   "pass": true,
+   "detail": "{\"dir\":\"ltr\",\"lang\":\"en\",\"stepsVisible\":false,\"stepCount\":0,\"tips\":0,\"nudges\":0,\"hints\":0,\"modePressed\":[\"false\",\"true\"],\"trainDisabled\":true,\"guard\":\"You need at least two classes that contain images. Add a class or images to continue.\",\"title\":\"Teach a computer to recognize your school\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "desktop/clean/en train disabled initially",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "desktop/clean/en guardrail message shown",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "desktop/clean/en no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":1280,\"cw\":1280,\"bw\":1280}"
+  },
+  {
+   "name": "desktop/clean/en no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "desktop/clean/en school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"Teach a computer to recognize your school\",\"classes\":[\"Book\",\"Pen\",\"School bag\",\"Chair\",\"Whiteboard\"]}"
+  },
+  {
+   "name": "desktop/clean/en school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/en encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/en keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "desktop/clean/en camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"Point the camera at one classroom object and keep it clear in the center of the frame. Avoid photographing people or names.\",\"sw\":1280,\"cw\":1280}"
+  },
+  {
+   "name": "mobile/guided/ar dir/lang",
+   "pass": true,
+   "detail": "rtl/ar"
+  },
+  {
+   "name": "mobile/guided/ar guided has steps+tooltips",
+   "pass": true,
+   "detail": "{\"dir\":\"rtl\",\"lang\":\"ar\",\"stepsVisible\":true,\"stepCount\":4,\"tips\":18,\"nudges\":1,\"hints\":3,\"modePressed\":[\"true\",\"false\"],\"trainDisabled\":true,\"guard\":\"تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.\",\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "mobile/guided/ar train disabled initially",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "mobile/guided/ar guardrail message shown",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "mobile/guided/ar no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":390,\"cw\":390,\"bw\":390}"
+  },
+  {
+   "name": "mobile/guided/ar no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile/guided/ar school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"classes\":[\"كتاب\",\"قلم\",\"حقيبة مدرسية\",\"كرسي\",\"سبورة\"]}"
+  },
+  {
+   "name": "mobile/guided/ar school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/ar encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/ar keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/ar camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"وجّه الكاميرا إلى شيء واحد داخل فصلك واجعله واضحًا في وسط الصورة. تجنّب تصوير الأشخاص والأسماء.\",\"sw\":390,\"cw\":390}"
+  },
+  {
+   "name": "mobile/guided/en dir/lang",
+   "pass": true,
+   "detail": "ltr/en"
+  },
+  {
+   "name": "mobile/guided/en guided has steps+tooltips",
+   "pass": true,
+   "detail": "{\"dir\":\"ltr\",\"lang\":\"en\",\"stepsVisible\":true,\"stepCount\":4,\"tips\":18,\"nudges\":1,\"hints\":3,\"modePressed\":[\"true\",\"false\"],\"trainDisabled\":true,\"guard\":\"You need at least two classes that contain images. Add a class or images to continue.\",\"title\":\"Teach a computer to recognize your school\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "mobile/guided/en train disabled initially",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "mobile/guided/en guardrail message shown",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "mobile/guided/en no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":390,\"cw\":390,\"bw\":390}"
+  },
+  {
+   "name": "mobile/guided/en no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile/guided/en school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"Teach a computer to recognize your school\",\"classes\":[\"Book\",\"Pen\",\"School bag\",\"Chair\",\"Whiteboard\"]}"
+  },
+  {
+   "name": "mobile/guided/en school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/en encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/en keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "mobile/guided/en camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"Point the camera at one classroom object and keep it clear in the center of the frame. Avoid photographing people or names.\",\"sw\":390,\"cw\":390}"
+  },
+  {
+   "name": "mobile/clean/ar dir/lang",
+   "pass": true,
+   "detail": "rtl/ar"
+  },
+  {
+   "name": "mobile/clean/ar clean has no steps/tooltips/nudges/hints",
+   "pass": true,
+   "detail": "{\"dir\":\"rtl\",\"lang\":\"ar\",\"stepsVisible\":false,\"stepCount\":0,\"tips\":0,\"nudges\":0,\"hints\":0,\"modePressed\":[\"false\",\"true\"],\"trainDisabled\":true,\"guard\":\"تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.\",\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "mobile/clean/ar train disabled initially",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "mobile/clean/ar guardrail message shown",
+   "pass": true,
+   "detail": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة."
+  },
+  {
+   "name": "mobile/clean/ar no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":390,\"cw\":390,\"bw\":390}"
+  },
+  {
+   "name": "mobile/clean/ar no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile/clean/ar school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"علّم الحاسب يتعرّف على مدرستك\",\"classes\":[\"كتاب\",\"قلم\",\"حقيبة مدرسية\",\"كرسي\",\"سبورة\"]}"
+  },
+  {
+   "name": "mobile/clean/ar school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/ar encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/ar keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/ar camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"وجّه الكاميرا إلى شيء واحد داخل فصلك واجعله واضحًا في وسط الصورة. تجنّب تصوير الأشخاص والأسماء.\",\"sw\":390,\"cw\":390}"
+  },
+  {
+   "name": "mobile/clean/en dir/lang",
+   "pass": true,
+   "detail": "ltr/en"
+  },
+  {
+   "name": "mobile/clean/en clean has no steps/tooltips/nudges/hints",
+   "pass": true,
+   "detail": "{\"dir\":\"ltr\",\"lang\":\"en\",\"stepsVisible\":false,\"stepCount\":0,\"tips\":0,\"nudges\":0,\"hints\":0,\"modePressed\":[\"false\",\"true\"],\"trainDisabled\":true,\"guard\":\"You need at least two classes that contain images. Add a class or images to continue.\",\"title\":\"Teach a computer to recognize your school\",\"font\":\"\\\"Noto Sans Arabic\\\", \\\"Noto Kufi Arabic\\\", \\\"Segoe UI\\\", Tahoma, \\\"Geeza Pro\\\", Arial, sans-serif\"}"
+  },
+  {
+   "name": "mobile/clean/en train disabled initially",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "mobile/clean/en guardrail message shown",
+   "pass": true,
+   "detail": "You need at least two classes that contain images. Add a class or images to continue."
+  },
+  {
+   "name": "mobile/clean/en no horizontal overflow",
+   "pass": true,
+   "detail": "{\"sw\":390,\"cw\":390,\"bw\":390}"
+  },
+  {
+   "name": "mobile/clean/en no untranslated strings",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile/clean/en school title and default classes",
+   "pass": true,
+   "detail": "{\"title\":\"Teach a computer to recognize your school\",\"classes\":[\"Book\",\"Pen\",\"School bag\",\"Chair\",\"Whiteboard\"]}"
+  },
+  {
+   "name": "mobile/clean/en school-only copy and tooltips",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/en encourages camera for classroom objects",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/en keeps SDAIA mapping",
+   "pass": true
+  },
+  {
+   "name": "mobile/clean/en camera opens with classroom privacy hint",
+   "pass": true,
+   "detail": "{\"open\":true,\"hint\":\"Point the camera at one classroom object and keep it clear in the center of the frame. Avoid photographing people or names.\",\"sw\":390,\"cw\":390}"
+  },
+  {
+   "name": "clean.html redirects to ?mode=clean",
+   "pass": true
+  },
+  {
+   "name": "guided.html redirects to ?mode=guided",
+   "pass": true
+  },
+  {
+   "name": "index defaults to guided + Arabic",
+   "pass": true
+  },
+  {
+   "name": "delete classes works",
+   "pass": true,
+   "detail": "[{\"id\":1,\"name\":\"كتاب\",\"n\":0},{\"id\":4,\"name\":\"كرسي\",\"n\":0}]"
+  },
+  {
+   "name": "add + rename class works",
+   "pass": true,
+   "detail": "[{\"id\":1,\"name\":\"كتاب\",\"n\":0},{\"id\":4,\"name\":\"كرسي\",\"n\":0},{\"id\":6,\"name\":\"طاولة\",\"n\":0}]"
+  },
+  {
+   "name": "guardrail blocks <3 images per class",
+   "pass": true,
+   "detail": "كل فئة تحتاج إلى 3 صور على الأقل. ينقص: كتاب (2/3)، كرسي (2/3)."
+  },
+  {
+   "name": "guided nudge: too few images",
+   "pass": true,
+   "detail": "[\"فئة «كتاب» فيها 2 صورة فقط. أضف المزيد (يُفضّل 8 أو أكثر) حتى يتعلم النموذج أشكالًا متعددة لهذا الشيء.\",\"فئة «كرسي» فيها 2 صورة فقط. أضف المزيد (يُفضّل 8 أو أكثر) حتى يتعلم النموذج أشكالًا متعددة لهذا الشيء.\",\"نصيحة: التقط بالكاميرا صورًا لكل أداة داخل الفصل من زوايا ومسافات وإضاءات مختلفة. بدّل مكان الأداة داخل الفصل بين الصور، ولا تكرر الصورة نفسها.\"]"
+  },
+  {
+   "name": "guardrail passes with >=3 per class",
+   "pass": true,
+   "detail": "جاهز للتدريب — عدد الفئات: 2، عدد الصور: 11."
+  },
+  {
+   "name": "guided nudge: unbalanced classes",
+   "pass": true,
+   "detail": "[\"فئة «كرسي» فيها 3 صورة فقط. أضف المزيد (يُفضّل 8 أو أكثر) حتى يتعلم النموذج أشكالًا متعددة لهذا الشيء.\",\"الفئات غير متوازنة: «كتاب» فيها 8 صورة بينما «كرسي» فيها 3. حاول أن يكون عدد الصور متقاربًا حتى لا ينحاز النموذج للفئة الأكبر.\",\"نصيحة: التقط بالكاميرا صورًا لكل أداة داخل الفصل من زوايا ومسافات وإضاءات مختلفة. بدّل مكان الأداة داخل الفصل بين الصور، ولا تكرر الصورة نفسها.\"]"
+  },
+  {
+   "name": "guided tooltip appears on hover",
+   "pass": true,
+   "detail": "الحقبة: مرور واحد كامل للنموذج على جميع صور التدريب. تكرار الحقب يساعده على تقليل أخطائه."
+  },
+  {
+   "name": "progress bar reaches 100%",
+   "pass": true,
+   "detail": "100"
+  },
+  {
+   "name": "chart has one point per epoch",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "name": "desktop e2e: all held-out school images classified correctly",
+   "pass": true,
+   "detail": "6/6"
+  },
+  {
+   "name": "language switch keeps classes and updates dir",
+   "pass": true
+  },
+  {
+   "name": "e2e English: no Arabic leftovers",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "e2e desktop no overflow",
+   "pass": true,
+   "detail": "{\"sw\":1280,\"cw\":1280,\"bw\":1280}"
+  },
+  {
+   "name": "switching to clean removes steps/tooltips/nudges",
+   "pass": true,
+   "detail": "{\"steps\":false,\"tips\":0,\"nudges\":0,\"url\":\"?mode=clean&lang=en\"}"
+  },
+  {
+   "name": "stale model blocks testing until retrained",
+   "pass": true,
+   "detail": "The classes or images changed after training. Train again before testing."
+  },
+  {
+   "name": "bad image file shows message",
+   "pass": true,
+   "detail": "One of the files could not be read as an image and was skipped."
+  },
+  {
+   "name": "webcam capture adds image to class",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "name": "mobile e2e: held-out book classified correctly",
+   "pass": true,
+   "detail": "{\"probs\":[0.9999998807907104,1.5381897355837282e-7],\"names\":[\"كتاب\",\"كرسي\"]}"
+  },
+  {
+   "name": "mobile e2e no overflow",
+   "pass": true,
+   "detail": "{\"sw\":390,\"cw\":390,\"bw\":390}"
+  },
+  {
+   "name": "mobile e2e Arabic: no Latin leftovers",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile tooltip tap shows and stays on screen",
+   "pass": true,
+   "detail": "{\"shown\":true,\"left\":82,\"right\":382,\"vw\":390}"
+  },
+  {
+   "name": "no browser errors or failed requests",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "e2e": {
+  "guardFew": "كل فئة تحتاج إلى 3 صور على الأقل. ينقص: كتاب (2/3)، كرسي (2/3).",
+  "guardOk": "جاهز للتدريب — عدد الفئات: 2، عدد الصور: 11.",
+  "trainSeconds": 7.284,
+  "history": [
+   {
+    "loss": 0.5962104797363281,
+    "acc": 0.625
+   },
+   {
+    "loss": 0.10762634873390198,
+    "acc": 1
+   },
+   {
+    "loss": 0.021024934947490692,
+    "acc": 1
+   },
+   {
+    "loss": 0.005608402658253908,
+    "acc": 1
+   },
+   {
+    "loss": 0.0020443126559257507,
+    "acc": 1
+   },
+   {
+    "loss": 0.000988417654298246,
+    "acc": 1
+   },
+   {
+    "loss": 0.0005089362384751439,
+    "acc": 1
+   },
+   {
+    "loss": 0.0003151905257254839,
+    "acc": 1
+   },
+   {
+    "loss": 0.00021011929493397474,
+    "acc": 1
+   },
+   {
+    "loss": 0.00016421597683802247,
+    "acc": 1
+   },
+   {
+    "loss": 0.00013134746404830366,
+    "acc": 1
+   },
+   {
+    "loss": 0.00011763353541027755,
+    "acc": 1
+   },
+   {
+    "loss": 0.00010777996067190543,
+    "acc": 1
+   },
+   {
+    "loss": 0.00010430951078888029,
+    "acc": 1
+   },
+   {
+    "loss": 0.00010159823432331905,
+    "acc": 1
+   },
+   {
+    "loss": 0.00010022967762779444,
+    "acc": 1
+   },
+   {
+    "loss": 0.00009998179302783683,
+    "acc": 1
+   },
+   {
+    "loss": 0.00009998179302783683,
+    "acc": 1
+   },
+   {
+    "loss": 0.00009998179302783683,
+    "acc": 1
+   },
+   {
+    "loss": 0.00009998179302783683,
+    "acc": 1
+   }
+  ],
+  "finalAcc": 1,
+  "finalLoss": 0.00009998179302783683,
+  "trainStatus": "اكتمل التدريب. الدقة النهائية على بيانات التدريب: 100.0%. جرّب الآن صورة جديدة في قسم الاختبار.",
+  "predictions": [
+   {
+    "file": "book_test_100.png",
+    "predicted": "كتاب",
+    "expected": "كتاب",
+    "confidence": 0.9999562501907349,
+    "probs": {
+     "كتاب": 0.9999562501907349,
+     "كرسي": 0.000043773179640993476
+    }
+   },
+   {
+    "file": "chair_test_100.png",
+    "predicted": "كرسي",
+    "expected": "كرسي",
+    "confidence": 0.9999793767929077,
+    "probs": {
+     "كتاب": 0.000020631241568480618,
+     "كرسي": 0.9999793767929077
+    }
+   },
+   {
+    "file": "book_test_101.png",
+    "predicted": "كتاب",
+    "expected": "كتاب",
+    "confidence": 0.9998461008071899,
+    "probs": {
+     "كتاب": 0.9998461008071899,
+     "كرسي": 0.0001539336226414889
+    }
+   },
+   {
+    "file": "chair_test_101.png",
+    "predicted": "كرسي",
+    "expected": "كرسي",
+    "confidence": 0.9999936819076538,
+    "probs": {
+     "كتاب": 0.000006335400030366145,
+     "كرسي": 0.9999936819076538
+    }
+   },
+   {
+    "file": "book_test_102.png",
+    "predicted": "كتاب",
+    "expected": "كتاب",
+    "confidence": 0.9999529123306274,
+    "probs": {
+     "كتاب": 0.9999529123306274,
+     "كرسي": 0.00004712757800007239
+    }
+   },
+   {
+    "file": "chair_test_102.png",
+    "predicted": "كرسي",
+    "expected": "كرسي",
+    "confidence": 0.9999855756759644,
+    "probs": {
+     "كتاب": 0.000014473689589067362,
+     "كرسي": 0.9999855756759644
+    }
+   }
+  ],
+  "predictionStatusAr": "التوقّع: كرسي بثقة 100.0%",
+  "testAccuracy": "6/6",
+  "predictionStatusEn": "Prediction: Chair with 100.0% confidence",
+  "webcam": {
+   "open": true,
+   "w": 640,
+   "err": ""
+  },
+  "mobilePrediction": {
+   "predicted": "كتاب",
+   "confidence": 0.9999998807907104,
+   "classes": [
+    {
+     "id": 1,
+     "name": "كتاب",
+     "n": 5
+    },
+    {
+     "id": 4,
+     "name": "كرسي",
+     "n": 4
+    }
+   ]
+  }
+ },
+ "desktop/guided/ar": {
+  "dir": "rtl",
+  "lang": "ar",
+  "stepsVisible": true,
+  "stepCount": 4,
+  "tips": 18,
+  "nudges": 1,
+  "hints": 3,
+  "modePressed": [
+   "true",
+   "false"
+  ],
+  "trainDisabled": true,
+  "guard": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.",
+  "title": "علّم الحاسب يتعرّف على مدرستك",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "desktop/guided/en": {
+  "dir": "ltr",
+  "lang": "en",
+  "stepsVisible": true,
+  "stepCount": 4,
+  "tips": 18,
+  "nudges": 1,
+  "hints": 3,
+  "modePressed": [
+   "true",
+   "false"
+  ],
+  "trainDisabled": true,
+  "guard": "You need at least two classes that contain images. Add a class or images to continue.",
+  "title": "Teach a computer to recognize your school",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "desktop/clean/ar": {
+  "dir": "rtl",
+  "lang": "ar",
+  "stepsVisible": false,
+  "stepCount": 0,
+  "tips": 0,
+  "nudges": 0,
+  "hints": 0,
+  "modePressed": [
+   "false",
+   "true"
+  ],
+  "trainDisabled": true,
+  "guard": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.",
+  "title": "علّم الحاسب يتعرّف على مدرستك",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "desktop/clean/en": {
+  "dir": "ltr",
+  "lang": "en",
+  "stepsVisible": false,
+  "stepCount": 0,
+  "tips": 0,
+  "nudges": 0,
+  "hints": 0,
+  "modePressed": [
+   "false",
+   "true"
+  ],
+  "trainDisabled": true,
+  "guard": "You need at least two classes that contain images. Add a class or images to continue.",
+  "title": "Teach a computer to recognize your school",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "mobile/guided/ar": {
+  "dir": "rtl",
+  "lang": "ar",
+  "stepsVisible": true,
+  "stepCount": 4,
+  "tips": 18,
+  "nudges": 1,
+  "hints": 3,
+  "modePressed": [
+   "true",
+   "false"
+  ],
+  "trainDisabled": true,
+  "guard": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.",
+  "title": "علّم الحاسب يتعرّف على مدرستك",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "mobile/guided/en": {
+  "dir": "ltr",
+  "lang": "en",
+  "stepsVisible": true,
+  "stepCount": 4,
+  "tips": 18,
+  "nudges": 1,
+  "hints": 3,
+  "modePressed": [
+   "true",
+   "false"
+  ],
+  "trainDisabled": true,
+  "guard": "You need at least two classes that contain images. Add a class or images to continue.",
+  "title": "Teach a computer to recognize your school",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "mobile/clean/ar": {
+  "dir": "rtl",
+  "lang": "ar",
+  "stepsVisible": false,
+  "stepCount": 0,
+  "tips": 0,
+  "nudges": 0,
+  "hints": 0,
+  "modePressed": [
+   "false",
+   "true"
+  ],
+  "trainDisabled": true,
+  "guard": "تحتاج إلى فئتين على الأقل تحتويان على صور. أضف فئة أو صورًا للمتابعة.",
+  "title": "علّم الحاسب يتعرّف على مدرستك",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ },
+ "mobile/clean/en": {
+  "dir": "ltr",
+  "lang": "en",
+  "stepsVisible": false,
+  "stepCount": 0,
+  "tips": 0,
+  "nudges": 0,
+  "hints": 0,
+  "modePressed": [
+   "false",
+   "true"
+  ],
+  "trainDisabled": true,
+  "guard": "You need at least two classes that contain images. Add a class or images to continue.",
+  "title": "Teach a computer to recognize your school",
+  "font": "\"Noto Sans Arabic\", \"Noto Kufi Arabic\", \"Segoe UI\", Tahoma, \"Geeza Pro\", Arial, sans-serif"
+ }
+}

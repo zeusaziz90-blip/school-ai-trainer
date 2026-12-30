@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علّم الحاسب يتعرّف على مدرستك</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">🏫</span>
+    <div>
+      <h1 id="appTitle"></h1>
+      <p id="appSubtitle" class="subtitle"></p>
+    </div>
+  </div>
+  <div class="switches">
+    <div class="switch" role="group" id="modeSwitch" aria-labelledby="modeSwitchLabel">
+      <span class="switch-label" id="modeSwitchLabel"></span>
+      <div class="seg">
+        <button type="button" id="modeGuided" data-mode="guided"></button>
+        <button type="button" id="modeClean" data-mode="clean"></button>
+      </div>
+    </div>
+    <div class="switch" role="group" id="langSwitch" aria-labelledby="langSwitchLabel">
+      <span class="switch-label" id="langSwitchLabel"></span>
+      <div class="seg lang">
+        <button type="button" id="langAr" data-lang="ar" lang="ar">العربية</button>
+        <button type="button" id="langEn" data-lang="en" lang="en">English</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="stepsPanel" class="steps" aria-labelledby="stepsTitle"></section>
+
+  <section class="card" id="classesSection" aria-labelledby="classesTitle">
+    <div class="section-head">
+      <h2 id="classesTitle"></h2>
+      <button type="button" class="btn secondary" id="addClassBtn"></button>
+    </div>
+    <p class="hint-text" id="classesHint"></p>
+    <div id="classGrid" class="class-grid"></div>
+    <div id="dataNudges" class="nudges" aria-live="polite"></div>
+  </section>
+
+  <section class="card" id="trainSection" aria-labelledby="trainTitle">
+    <div class="section-head">
+      <h2 id="trainTitle"></h2>
+    </div>
+    <p class="hint-text" id="trainHint"></p>
+    <div class="train-controls">
+      <label class="epochs-label" for="epochsInput"><span id="epochsLabel"></span></label>
+      <input type="number" id="epochsInput" min="5" max="100" step="1" value="20" inputmode="numeric">
+      <button type="button" class="btn primary" id="trainBtn"></button>
+    </div>
+    <p id="guardrail" class="guardrail" role="status" aria-live="polite"></p>
+    <div class="progress-wrap" id="progressWrap" hidden>
+      <div class="progress" role="progressbar" id="progressBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressFill"></div></div>
+      <p id="trainStatus" class="status" aria-live="polite"></p>
+    </div>
+    <div class="chart-wrap" id="chartWrap" hidden>
+      <h3 id="chartTitle"></h3>
+      <canvas id="chart" width="640" height="260" role="img"></canvas>
+      <div class="legend" id="chartLegend"></div>
+      <p id="finalMetrics" class="metrics"></p>
+    </div>
+    <div id="trainNudges" class="nudges" aria-live="polite"></div>
+  </section>
+
+  <section class="card" id="testSection" aria-labelledby="testTitle">
+    <div class="section-head">
+      <h2 id="testTitle"></h2>
+    </div>
+    <p class="hint-text" id="testHint"></p>
+    <div class="test-controls">
+      <button type="button" class="btn primary" id="testCamBtn"></button>
+      <label class="btn secondary file-btn" id="testUploadLabel"><span id="testUploadText"></span><input type="file" id="testFile" accept="image/*" hidden></label>
+    </div>
+    <div class="test-drop" id="testDrop"></div>
+    <div class="test-result" id="testResult" hidden>
+      <img id="testPreview" alt="">
+      <div class="bars" id="bars"></div>
+    </div>
+    <p id="testStatus" class="status" aria-live="polite"></p>
+    <div id="testNudges" class="nudges" aria-live="polite"></div>
+  </section>
+
+  <section class="card competencies" id="compSection" aria-labelledby="compTitle">
+    <h2 id="compTitle"></h2>
+    <ul id="compList"></ul>
+    <p class="small" id="compSource"></p>
+  </section>
+</main>
+
+<footer>
+  <p id="privacyNote"></p>
+</footer>
+
+<div class="modal" id="camModal" hidden role="dialog" aria-modal="true" aria-labelledby="camTitle">
+  <div class="modal-box">
+    <h3 id="camTitle"></h3>
+    <p class="cam-hint" id="camHint"></p>
+    <video id="camVideo" autoplay playsinline muted></video>
+    <p id="camError" class="guardrail" role="alert"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn primary" id="camCapture"></button>
+      <button type="button" class="btn secondary" id="camClose"></button>
+    </div>
+  </div>
+</div>
+
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+<script src="vendor/tf.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
